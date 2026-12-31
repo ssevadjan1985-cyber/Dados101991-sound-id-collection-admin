@@ -1,0 +1,709 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+-- Instances: 54 | Scripts: 17 | Modules: 0 | Tags: 0
+local G2L = {};
+
+-- StarterGui.ScreenGui
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["ResetOnSpawn"] = false;
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- StarterGui.ScreenGui.Frame
+G2L["2"] = Instance.new("Frame", G2L["1"]);
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2"]["BorderSizePixel"] = 0;
+G2L["2"]["Position"] = UDim2.new(0.10736, 0, 0.19985, 0);
+G2L["2"]["Size"] = UDim2.new(0, 715, 0, 380);
+
+
+-- StarterGui.ScreenGui.Frame.UIStroke
+G2L["3"] = Instance.new("UIStroke", G2L["2"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextBox
+G2L["4"] = Instance.new("TextBox", G2L["2"]);
+G2L["4"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["BorderSizePixel"] = 0;
+G2L["4"]["CursorPosition"] = -1;
+G2L["4"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4"]["Position"] = UDim2.new(0.0235, 0, 0.02514, 0);
+G2L["4"]["Size"] = UDim2.new(0, 199, 0, 104);
+G2L["4"]["Text"] = [[]];
+G2L["4"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["TextScaled"] = true;
+G2L["4"]["TextSize"] = 14;
+G2L["4"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextBox.UIStroke
+G2L["5"] = Instance.new("UIStroke", G2L["4"]);
+G2L["5"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextBox.LocalScript
+G2L["6"] = Instance.new("LocalScript", G2L["4"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextBox
+G2L["7"] = Instance.new("TextBox", G2L["2"]);
+G2L["7"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["7"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["BorderSizePixel"] = 0;
+G2L["7"]["CursorPosition"] = -1;
+G2L["7"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["7"]["Position"] = UDim2.new(0.68452, 0, 0.02514, 0);
+G2L["7"]["Size"] = UDim2.new(0, 199, 0, 104);
+G2L["7"]["Text"] = [[]];
+G2L["7"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["TextScaled"] = true;
+G2L["7"]["TextSize"] = 14;
+G2L["7"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextBox.UIStroke
+G2L["8"] = Instance.new("UIStroke", G2L["7"]);
+G2L["8"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextBox.LocalScript
+G2L["9"] = Instance.new("LocalScript", G2L["7"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextBox
+G2L["a"] = Instance.new("TextBox", G2L["2"]);
+G2L["a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["BorderSizePixel"] = 0;
+G2L["a"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["a"]["Position"] = UDim2.new(0.3142, 0, 0.02514, 0);
+G2L["a"]["SelectionStart"] = 1;
+G2L["a"]["Size"] = UDim2.new(0, 256, 0, 104);
+G2L["a"]["Text"] = [[]];
+G2L["a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["TextScaled"] = true;
+G2L["a"]["TextSize"] = 14;
+G2L["a"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextBox.UIStroke
+G2L["b"] = Instance.new("UIStroke", G2L["a"]);
+G2L["b"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextBox.LocalScript
+G2L["c"] = Instance.new("LocalScript", G2L["a"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Drag
+G2L["d"] = Instance.new("LocalScript", G2L["2"]);
+G2L["d"]["Name"] = [[Drag]];
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["e"] = Instance.new("TextButton", G2L["2"]);
+G2L["e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["BorderSizePixel"] = 0;
+G2L["e"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["e"]["Position"] = UDim2.new(0.02326, 0, 0.31642, 0);
+G2L["e"]["Size"] = UDim2.new(0, 200, 0, 58);
+G2L["e"]["Text"] = [[K00PKID THEME]];
+G2L["e"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["TextScaled"] = true;
+G2L["e"]["TextSize"] = 14;
+G2L["e"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["f"] = Instance.new("UIStroke", G2L["e"]);
+G2L["f"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["10"] = Instance.new("LocalScript", G2L["e"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["11"] = Instance.new("TextButton", G2L["2"]);
+G2L["11"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["11"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["11"]["BorderSizePixel"] = 0;
+G2L["11"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["11"]["Position"] = UDim2.new(0.02186, 0, 0.48983, 0);
+G2L["11"]["Size"] = UDim2.new(0, 200, 0, 58);
+G2L["11"]["Text"] = [[G00BYD0LAN THEME]];
+G2L["11"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["11"]["TextScaled"] = true;
+G2L["11"]["TextSize"] = 14;
+G2L["11"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["12"] = Instance.new("UIStroke", G2L["11"]);
+G2L["12"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["13"] = Instance.new("LocalScript", G2L["11"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["14"] = Instance.new("TextButton", G2L["2"]);
+G2L["14"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["14"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["14"]["BorderSizePixel"] = 0;
+G2L["14"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["14"]["Position"] = UDim2.new(0.02326, 0, 0.65932, 0);
+G2L["14"]["Size"] = UDim2.new(0, 200, 0, 58);
+G2L["14"]["Text"] = [[SPOOKY SCARY SEKELTON]];
+G2L["14"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["14"]["TextScaled"] = true;
+G2L["14"]["TextSize"] = 14;
+G2L["14"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["15"] = Instance.new("UIStroke", G2L["14"]);
+G2L["15"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["16"] = Instance.new("LocalScript", G2L["14"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["17"] = Instance.new("TextButton", G2L["2"]);
+G2L["17"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["17"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["17"]["BorderSizePixel"] = 0;
+G2L["17"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["17"]["Position"] = UDim2.new(0.31548, 0, 0.31642, 0);
+G2L["17"]["Size"] = UDim2.new(0, 256, 0, 58);
+G2L["17"]["Text"] = [[THIS IS SPARTAA]];
+G2L["17"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["17"]["TextScaled"] = true;
+G2L["17"]["TextSize"] = 14;
+G2L["17"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["18"] = Instance.new("UIStroke", G2L["17"]);
+G2L["18"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["19"] = Instance.new("LocalScript", G2L["17"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["1a"] = Instance.new("TextButton", G2L["2"]);
+G2L["1a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1a"]["BorderSizePixel"] = 0;
+G2L["1a"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1a"]["Position"] = UDim2.new(0.31408, 0, 0.48983, 0);
+G2L["1a"]["Size"] = UDim2.new(0, 256, 0, 58);
+G2L["1a"]["Text"] = [[EFN]];
+G2L["1a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1a"]["TextScaled"] = true;
+G2L["1a"]["TextSize"] = 14;
+G2L["1a"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["1b"] = Instance.new("UIStroke", G2L["1a"]);
+G2L["1b"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["1c"] = Instance.new("LocalScript", G2L["1a"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["1d"] = Instance.new("TextButton", G2L["2"]);
+G2L["1d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1d"]["BorderSizePixel"] = 0;
+G2L["1d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1d"]["Position"] = UDim2.new(0.31408, 0, 0.65669, 0);
+G2L["1d"]["Size"] = UDim2.new(0, 256, 0, 58);
+G2L["1d"]["Text"] = [[YOU BEEN TROLLED]];
+G2L["1d"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1d"]["TextScaled"] = true;
+G2L["1d"]["TextSize"] = 14;
+G2L["1d"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["1e"] = Instance.new("UIStroke", G2L["1d"]);
+G2L["1e"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["1f"] = Instance.new("LocalScript", G2L["1d"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["20"] = Instance.new("TextButton", G2L["2"]);
+G2L["20"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["20"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["20"]["BorderSizePixel"] = 0;
+G2L["20"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["20"]["Position"] = UDim2.new(0.68443, 0, 0.31642, 0);
+G2L["20"]["Size"] = UDim2.new(0, 200, 0, 58);
+G2L["20"]["Text"] = [[TRI PALOSKI]];
+G2L["20"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["20"]["TextScaled"] = true;
+G2L["20"]["TextSize"] = 14;
+G2L["20"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["21"] = Instance.new("UIStroke", G2L["20"]);
+G2L["21"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["22"] = Instance.new("LocalScript", G2L["20"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["23"] = Instance.new("TextButton", G2L["2"]);
+G2L["23"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["23"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["23"]["BorderSizePixel"] = 0;
+G2L["23"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["23"]["Position"] = UDim2.new(0.68303, 0, 0.48983, 0);
+G2L["23"]["Size"] = UDim2.new(0, 200, 0, 58);
+G2L["23"]["Text"] = [[LOTSA SPAGETTI]];
+G2L["23"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["23"]["TextScaled"] = true;
+G2L["23"]["TextSize"] = 14;
+G2L["23"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["24"] = Instance.new("UIStroke", G2L["23"]);
+G2L["24"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["25"] = Instance.new("LocalScript", G2L["23"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["26"] = Instance.new("TextButton", G2L["2"]);
+G2L["26"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["26"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["26"]["BorderSizePixel"] = 0;
+G2L["26"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["26"]["Position"] = UDim2.new(0.68443, 0, 0.65669, 0);
+G2L["26"]["Size"] = UDim2.new(0, 200, 0, 58);
+G2L["26"]["Text"] = [[I JUST HIT THE JACKPOT]];
+G2L["26"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["26"]["TextScaled"] = true;
+G2L["26"]["TextSize"] = 14;
+G2L["26"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["27"] = Instance.new("UIStroke", G2L["26"]);
+G2L["27"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["28"] = Instance.new("LocalScript", G2L["26"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["29"] = Instance.new("TextButton", G2L["2"]);
+G2L["29"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["29"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["29"]["BorderSizePixel"] = 0;
+G2L["29"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["29"]["Position"] = UDim2.new(0.02326, 0, 0.82774, 0);
+G2L["29"]["Size"] = UDim2.new(0, 200, 0, 58);
+G2L["29"]["Text"] = [[SINISTER 333]];
+G2L["29"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["29"]["TextScaled"] = true;
+G2L["29"]["TextSize"] = 14;
+G2L["29"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["2a"] = Instance.new("UIStroke", G2L["29"]);
+G2L["2a"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["2b"] = Instance.new("LocalScript", G2L["29"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["2c"] = Instance.new("TextButton", G2L["2"]);
+G2L["2c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2c"]["BorderSizePixel"] = 0;
+G2L["2c"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2c"]["Position"] = UDim2.new(0.31416, 0, 0.82774, 0);
+G2L["2c"]["Size"] = UDim2.new(0, 125, 0, 58);
+G2L["2c"]["Text"] = [[ANONYMOUSIFY]];
+G2L["2c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2c"]["TextScaled"] = true;
+G2L["2c"]["TextSize"] = 14;
+G2L["2c"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["2d"] = Instance.new("UIStroke", G2L["2c"]);
+G2L["2d"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["2e"] = Instance.new("LocalScript", G2L["2c"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["2f"] = Instance.new("TextButton", G2L["2"]);
+G2L["2f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2f"]["BorderSizePixel"] = 0;
+G2L["2f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2f"]["Position"] = UDim2.new(0.6834, 0, 0.82774, 0);
+G2L["2f"]["Size"] = UDim2.new(0, 200, 0, 58);
+G2L["2f"]["Text"] = [[D4TA THEME]];
+G2L["2f"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2f"]["TextScaled"] = true;
+G2L["2f"]["TextSize"] = 14;
+G2L["2f"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["30"] = Instance.new("UIStroke", G2L["2f"]);
+G2L["30"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["31"] = Instance.new("LocalScript", G2L["2f"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextLabel
+G2L["32"] = Instance.new("TextLabel", G2L["2"]);
+G2L["32"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["32"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["32"]["BorderSizePixel"] = 0;
+G2L["32"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["32"]["Position"] = UDim2.new(0, 0, -0.13158, 0);
+G2L["32"]["Size"] = UDim2.new(0, 715, 0, 50);
+G2L["32"]["Text"] = [[DADOS101991 SOUND ID COLLECTION]];
+G2L["32"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["32"]["TextScaled"] = true;
+G2L["32"]["TextSize"] = 14;
+G2L["32"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextLabel.UIStroke
+G2L["33"] = Instance.new("UIStroke", G2L["32"]);
+G2L["33"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton
+G2L["34"] = Instance.new("TextButton", G2L["2"]);
+G2L["34"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["34"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["34"]["BorderSizePixel"] = 0;
+G2L["34"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["34"]["Position"] = UDim2.new(0.49738, 0, 0.82774, 0);
+G2L["34"]["Size"] = UDim2.new(0, 125, 0, 58);
+G2L["34"]["Text"] = [[STOP THE SOUND IDS]];
+G2L["34"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["34"]["TextScaled"] = true;
+G2L["34"]["TextSize"] = 14;
+G2L["34"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.UIStroke
+G2L["35"] = Instance.new("UIStroke", G2L["34"]);
+G2L["35"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+G2L["36"] = Instance.new("LocalScript", G2L["34"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextBox.LocalScript
+local function C_6()
+local script = G2L["6"];
+	local textBox = script.Parent
+	local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+	
+	textBox.PlaceholderText = "type ur pitch here"
+	textBox.Text = ""
+	
+	textBox.FocusLost:Connect(function(enterPressed)
+		if enterPressed and textBox.Text ~= "" then
+			local cleaned = string.gsub(textBox.Text, "%s+", "")
+			local pitchValue = tonumber(cleaned)
+			if pitchValue then
+				RC:InvokeServer(";pitch " .. tostring(pitchValue))
+			end
+			textBox.Text = ""
+		end
+	end)
+	
+end;
+task.spawn(C_6);
+-- StarterGui.ScreenGui.Frame.TextBox.LocalScript
+local function C_9()
+local script = G2L["9"];
+	local textBox = script.Parent
+	local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+	
+	textBox.PlaceholderText = "type ur sound volume here"
+	textBox.Text = ""
+	
+	textBox.FocusLost:Connect(function(enterPressed)
+		if enterPressed and textBox.Text ~= "" then
+			local cleaned = string.lower(string.gsub(textBox.Text, "%s+", ""))
+			if cleaned == "inf" or tonumber(cleaned) then
+				RC:InvokeServer(";volume " .. cleaned)
+			end
+			textBox.Text = ""
+		end
+	end)
+	
+end;
+task.spawn(C_9);
+-- StarterGui.ScreenGui.Frame.TextBox.LocalScript
+local function C_c()
+local script = G2L["c"];
+	local textBox = script.Parent
+	local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+	
+	textBox.PlaceholderText = "ur sound id here"
+	textBox.Text = ""
+	
+	textBox.FocusLost:Connect(function(enterPressed)
+		if enterPressed and textBox.Text ~= "" then
+			local audioId = string.match(textBox.Text, "%d+")
+			if audioId then
+				RC:InvokeServer(";music " .. audioId)
+			end
+			textBox.Text = ""
+		end
+	end)
+	
+end;
+task.spawn(C_c);
+-- StarterGui.ScreenGui.Frame.Drag
+local function C_d()
+local script = G2L["d"];
+	local UIS = game:GetService('UserInputService')
+	local frame = script.Parent
+	local dragToggle = nil
+	local dragSpeed = 0.25
+	local dragStart = nil
+	local startPos = nil
+	
+	local function updateInput(input)
+		local delta = input.Position - dragStart
+		local position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X,
+			startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+		game:GetService('TweenService'):Create(frame, TweenInfo.new(dragSpeed), {Position = position}):Play()
+	end
+	
+	frame.InputBegan:Connect(function(input)
+		if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then 
+			dragToggle = true
+			dragStart = input.Position
+			startPos = frame.Position
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragToggle = false
+				end
+			end)
+		end
+	end)
+	
+	UIS.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			if dragToggle then
+				updateInput(input)
+			end
+		end
+	end)
+	
+end;
+task.spawn(C_d);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_10()
+local script = G2L["10"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 1839246711 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_10);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_13()
+local script = G2L["13"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 1847661783 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_13);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_16()
+local script = G2L["16"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 76275634961579 ;pitch 0.1 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_16);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_19()
+local script = G2L["19"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 140240856766854 ;pitch 0.2 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_19);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_1c()
+local script = G2L["1c"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 134613275675116 ;pitch 0.15 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_1c);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_1f()
+local script = G2L["1f"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 112626671704099 ;pitch 0.2 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_1f);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_22()
+local script = G2L["22"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 76399771617087 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_22);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_25()
+local script = G2L["25"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 99907604701668 ;pitch 0.15 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_25);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_28()
+local script = G2L["28"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 103164709349208 ;pitch 0.15 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_28);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_2b()
+local script = G2L["2b"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 77561659976366 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_2b);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_2e()
+local script = G2L["2e"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 1840712882 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_2e);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_31()
+local script = G2L["31"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";music 1839246774 ;volume inf")
+	end)
+	
+end;
+task.spawn(C_31);
+-- StarterGui.ScreenGui.Frame.TextButton.LocalScript
+local function C_36()
+local script = G2L["36"];
+	local Parent = script.Parent
+	Parent.MouseButton1Click:Connect(function()
+		local RC = game:GetService("ReplicatedStorage"):WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
+		RC:InvokeServer(";unmusic")
+	end)
+	
+end;
+task.spawn(C_36);
+
+return G2L["1"], require;
